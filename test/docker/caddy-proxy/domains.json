@@ -45,6 +45,7 @@
             "primary": "private.example.com",
             "upstream": "https://private:8443",
             "auth": true,
+            "userHeader": "X-Authentik-Username",
             "custom": true
         }
     ]
